@@ -125,7 +125,7 @@ This AI-powered solution is designed to:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/SASIDEVIvenaram/FlipVision.git
+   git clone https://github.com/Santhosh-0031/FlipIQ
 2. Install dependencies:
    ```bash
    pip install -r requirements.txt
